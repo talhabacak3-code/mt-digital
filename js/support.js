@@ -71,6 +71,10 @@
       wa: 'Merhaba, bilgi almak istiyorum' },
     { k: ['calisma saati', 'saat', 'acik', 'ne zaman'],
       a: 'WhatsApp’tan bize 7/24 yazabilirsiniz; en kısa sürede dönüş yapıyoruz.' },
+    { k: ['portfoy', 'referans', 'ornek calisma', 'ornek site', 'daha once', 'yaptiginiz isler', 'proje ornegi'],
+      a: 'Tamamladığımız projeleri, müşterilerimizin paylaşım onayını aldıkça sitemizin Portföy bölümünde yayınlıyoruz. İşletmenize en yakın örnek çalışmaları hemen paylaşabiliriz; WhatsApp’tan yazmanız yeterli: 0553 676 91 56' },
+    { k: ['form', 'teklif formu', 'teklif al', 'basvuru', 'talep olustur', 'nasil teklif alirim'],
+      a: 'Sitemizdeki “Teklif Alın” bölümünden formu doldurabilirsiniz: ad soyad, telefon, e-posta ve ilgilendiğiniz hizmeti seçmeniz yeterli. Talebinizi aldıktan sonra size dönüyoruz. Daha hızlısı için WhatsApp: 0553 676 91 56' },
     { k: ['tesekkur', 'sagol', 'eyvallah', 'tskler'],
       a: 'Rica ederiz! 🙌 Başka bir sorunuz olursa buradayım.' }
   ];
