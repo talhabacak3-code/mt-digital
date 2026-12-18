@@ -22,13 +22,28 @@
    ===================================================================== */
 
 window.PROJELER = [
-  // Örnek (kullanmak için başındaki // işaretlerini kaldırıp bilgileri değiştirin):
-  // {
-  //   baslik:    'Örnek Kurumsal Site',
-  //   kategori:  'Web Tasarım',
-  //   aciklama:  'Kurumsal tanıtım sitesi ve yönetim paneli kurulumu.',
-  //   gorsel:    'assets/img/portfoy/ornek.jpg',
-  //   gorselAlt: 'Örnek kurumsal site ana sayfa görünümü',
-  //   baglanti:  'https://ornek.com'
-  // }
+  {
+    baslik:    'Diş Hekimi Murat Serteser',
+    kategori:  'Sağlık · Web Tasarım',
+    aciklama:  'Afyonkarahisar\'da bir diş muayenehanesi için çok sayfalı site: tedavi anlatımları, muayenehane galerisi, blog, sık sorulan sorular ve hasta sorularını yanıtlayan destek asistanı.',
+    gorsel:    'assets/img/portfoy/serteser-dis.jpg',
+    gorselAlt: 'Serteser Diş web sitesinin ana sayfa görünümü',
+    baglanti:  'https://serteserdis.com'
+  },
+  {
+    baslik:    'Önder Mali Müşavirlik',
+    kategori:  'Kurumsal · Web Tasarım',
+    aciklama:  'Serbest muhasebeci mali müşavir için kurumsal site: hizmet sayfaları, güncel mevzuat duyuruları, vergi takvimi ve hesaplama araçları.',
+    gorsel:    'assets/img/portfoy/onder-mali-musavirlik.jpg',
+    gorselAlt: 'Önder Mali Müşavirlik web sitesinin ana sayfa görünümü',
+    baglanti:  'https://ondermalimusavirlik.com'
+  },
+  {
+    baslik:    'İncir Bahçesi',
+    kategori:  'Marka · Satış Sitesi',
+    aciklama:  'Yöresel ürünler satan yeni bir aile markası için tek sayfalık tanıtım ve WhatsApp üzerinden sipariş alan satış sitesi.',
+    gorsel:    'assets/img/portfoy/incir-bahcesi.jpg',
+    gorselAlt: 'İncir Bahçesi web sitesinin ana sayfa görünümü',
+    baglanti:  'https://incirbahcesi.com.tr'
+  }
 ];

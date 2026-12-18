@@ -6,7 +6,7 @@
 <title>İmge Dijital | Dijital Büyüme Ajansı — Afyonkarahisar</title>
 <meta name="description" content="Web tasarım, e-ticaret, pazaryeri, SEO, Google ve Meta reklamları, sosyal medya ve ERP. Afyonkarahisar merkezli, Türkiye geneli dijital büyüme ajansı." />
 <link rel="canonical" href="https://imgedijital.com/" />
-<meta name="theme-color" content="#0a0a0b" />
+<meta name="theme-color" content="#0f2742" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="author" content="İmge Dijital" />
 
@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/style.css?v=40" />
+<link rel="stylesheet" href="css/style.css?v=42" />
 </head>
 <body>
 
@@ -103,60 +103,34 @@
       </div>
     </div>
 
-    <!-- dijital büyüme görselleştirmesi: site · sipariş · reklam · dönüşüm -->
-    <div class="viz" id="viz" aria-hidden="true">
+    <!-- canlı yapım sahnesi: gerçek portföy projeleri gözün önünde kurulur -->
+    <div class="viz viz-live" id="viz" aria-hidden="true">
 
-      <!-- A — kurumsal web arayüzü -->
-      <div class="viz-panel viz-site" data-depth="12">
-        <div class="viz-bar">
+      <div class="viz-panel bld" data-depth="10" id="bld">
+        <div class="bld-bar">
           <i></i><i></i><i></i>
-          <u>imgedijital.com</u>
+          <u><span class="bld-lock">https://</span><span id="bldUrl">serteserdis.com</span><span class="bld-caret"></span></u>
         </div>
-        <div class="viz-site-body">
-          <span class="ln t"></span>
-          <span class="ln s"></span>
-          <span class="ln s2"></span>
-          <span class="chip"></span>
-          <div class="viz-site-grid"><b></b><b></b><b></b></div>
-        </div>
-      </div>
-
-      <!-- D — dönüşüm oranı halkası -->
-      <div class="viz-panel viz-ring" data-depth="30">
-        <svg viewBox="0 0 72 72">
-          <circle class="tr" cx="36" cy="36" r="30"/>
-          <circle class="pr" cx="36" cy="36" r="30"/>
-        </svg>
-        <p>Dönüşüm<br />optimizasyonu</p>
-      </div>
-
-      <!-- C — e-ticaret sipariş akışı -->
-      <div class="viz-panel viz-shop" data-depth="22">
-        <div class="viz-h"><span>Siparişler</span></div>
-        <div class="viz-row"><b></b><s><u></u><u></u></s><em>+1</em></div>
-        <div class="viz-row"><b></b><s><u></u><u></u></s><em>+1</em></div>
-        <div class="viz-row"><b></b><s><u></u><u></u></s><em>+1</em></div>
-      </div>
-
-      <!-- B — reklam performansı -->
-      <div class="viz-panel viz-perf" data-depth="18">
-        <div class="viz-h">
-          <span>Reklam performansı</span>
-          <b>Google · Meta</b>
-        </div>
-        <div class="viz-chart">
-          <div class="viz-bars">
-            <i style="height:28%;animation-delay:.15s"></i>
-            <i style="height:40%;animation-delay:.22s"></i>
-            <i style="height:34%;animation-delay:.29s"></i>
-            <i style="height:52%;animation-delay:.36s"></i>
-            <i style="height:46%;animation-delay:.43s"></i>
-            <i style="height:66%;animation-delay:.5s"></i>
-            <i style="height:60%;animation-delay:.57s"></i>
-            <i class="hi" style="height:82%;animation-delay:.64s"></i>
-            <i class="hi" style="height:96%;animation-delay:.71s"></i>
+        <div class="bld-view">
+          <div class="bld-wire" id="bldWire">
+            <div class="w-nav"><b></b><s></s><s></s><s></s><em></em></div>
+            <div class="w-hero"><div><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w4"></i></div><span></span></div>
+            <div class="w-grid"><b></b><b></b><b></b></div>
           </div>
+          <img class="bld-shot" id="bldShot" src="assets/img/portfoy/serteser-dis.jpg" alt="" width="1520" height="950" decoding="async" />
+          <span class="bld-scan" id="bldScan"></span>
         </div>
+      </div>
+
+      <div class="viz-panel bld-log" data-depth="26">
+        <div class="viz-h"><span>Canlı proje</span><b id="bldCount">01 / 03</b></div>
+        <strong id="bldName">Diş Hekimi Murat Serteser</strong>
+        <em id="bldCat">Sağlık · Web Tasarım</em>
+        <ol class="bld-steps" id="bldSteps">
+          <li>İskelet</li>
+          <li>Tasarım</li>
+          <li>Yayında</li>
+        </ol>
       </div>
 
     </div>
@@ -936,7 +910,7 @@
 </section>
 
 <!-- ===================== SSS ===================== -->
-<section class="sec" id="sss">
+<section class="sec lt lt-2" id="sss">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="label"><span class="tick">✳</span> Sıkça sorulan sorular</span>
@@ -1062,6 +1036,7 @@
         <a href="/e-ticaret">E-Ticaret Sistemleri</a>
         <a href="/seo-hizmeti">SEO ve Görünürlük</a>
         <a href="/google-ads-yonetimi">Google &amp; Meta Reklamları</a>
+        <a href="/saglik-turizmi">Sağlık Turizmi Web Siteleri</a>
         <a href="#hizmetler">Pazaryeri Yönetimi</a>
         <a href="#hizmetler">Sosyal Medya ve İçerik</a>
         <a href="#hizmetler">ERP ve İş Süreçleri</a>
@@ -1164,8 +1139,9 @@
   </button>
 </div>
 
-<script src="js/projects.js?v=1" defer></script>
+<script src="js/projects.js?v=2" defer></script>
 <script src="js/main.js?v=20" defer></script>
+<script src="js/hero-build.js?v=1" defer></script>
 <script src="js/consent.js?v=5" defer></script>
 <script src="js/support.js?v=6" defer></script>
 

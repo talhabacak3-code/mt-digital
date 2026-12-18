@@ -22,7 +22,7 @@ Yerelde denemek için `index.html` dosyasını tarayıcıda açın.
 ## İletişim
 
 - 📞 Telefon: 0553 676 91 56
-- 💬 WhatsApp: 0553 676 91 57
+- 💬 WhatsApp: 0553 676 91 56
 - 📍 Afyonkarahisar / Merkez
 
 ## Notlar
