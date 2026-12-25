@@ -695,6 +695,11 @@ h1, h2, h3, h4 {
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: clamp(22px, 2.6vw, 34px);
 }
+/* Tam dört proje varken otomatik ızgara 3+1 diziyor ve ikinci satırda tek
+   başına bir kart kalıyordu; bu sayıda 2x2 daha dengeli duruyor. Üç, beş ve
+   altı projede otomatik dizilim zaten dengeli. */
+.pf-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .pf-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr; } }
 .pf-card {
   background: var(--paper);
   border: 1px solid var(--chalk);

@@ -23,6 +23,14 @@
 
 window.PROJELER = [
   {
+    baslik:    'Ahmet Barlak İnşaat & Mühendislik',
+    kategori:  'İnşaat · Kurumsal Web Tasarım',
+    aciklama:  'Afyonkarahisar merkezli inşaat ve mühendislik firması için kurumsal site: dört hizmet alanının ayrı ayrı anlatıldığı hizmetler sayfası, arsadan anahtara beş aşamalı süreç anlatımı ve teknik çizim diline dayanan özgün bir görsel kimlik.',
+    gorsel:    'assets/img/portfoy/ahmet-barlak-insaat.jpg',
+    gorselAlt: 'Ahmet Barlak İnşaat web sitesinin ana sayfa görünümü',
+    baglanti:  'https://ahmetbarlakinsaat.com.tr'
+  },
+  {
     baslik:    'Diş Hekimi Murat Serteser',
     kategori:  'Sağlık · Web Tasarım',
     aciklama:  'Afyonkarahisar\'da bir diş muayenehanesi için çok sayfalı site: tedavi anlatımları, muayenehane galerisi, blog, sık sorulan sorular ve hasta sorularını yanıtlayan destek asistanı.',
