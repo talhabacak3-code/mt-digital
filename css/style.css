@@ -827,70 +827,7 @@ h1, h2, h3, h4 {
 .mf-list h3 { font-size: 1.04rem; margin-bottom: 5px; }
 .mf-list p { font-size: .91rem; color: var(--ink-2); }
 
-/* ---------- 14. BARKOSET #KAMPÜS ---------- */
-.bk { position: relative; background: var(--void); overflow: hidden; }
-.bk::before {
-  content: '';
-  position: absolute;
-  left: 50%; top: 0;
-  width: 900px; height: 460px;
-  transform: translateX(-50%);
-  background: radial-gradient(ellipse at top, rgba(47,182,203,.16), transparent 66%);
-  filter: blur(18px);
-  pointer-events: none;
-}
-.bk-in { position: relative; z-index: 1; }
-.bk-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 7px 15px;
-  border: 1px solid rgba(47,182,203,.4);
-  background: var(--volt-dim);
-  border-radius: 100px;
-  font-family: var(--mono);
-  font-size: .625rem;
-  letter-spacing: .13em;
-  text-transform: uppercase;
-  color: var(--volt);
-  margin-bottom: 26px;
-}
-.bk-name {
-  font-family: var(--display);
-  font-size: clamp(1.9rem, 4vw, 3rem);
-  font-weight: 800;
-  letter-spacing: -.038em;
-  margin-bottom: 18px;
-}
-.bk-name span { color: var(--volt); }
-.bk-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(36px, 5vw, 72px);
-  align-items: center;
-}
-.bk-feat { display: grid; gap: 1px; }
-.bk-feat li {
-  display: grid;
-  grid-template-columns: 40px minmax(0, 1fr);
-  align-items: start;
-  gap: 15px;
-  padding: 17px 0;
-  border-bottom: 1px solid var(--line);
-}
-.bk-feat li:first-child { border-top: 1px solid var(--line); }
-.bk-feat .ic {
-  width: 32px; height: 32px;
-  border: 1px solid rgba(47,182,203,.32);
-  border-radius: var(--r);
-  display: grid; place-items: center;
-  background: var(--volt-dim);
-}
-.bk-feat .ic svg { width: 15px; height: 15px; stroke: var(--volt); }
-.bk-feat strong { display: block; font-size: .97rem; font-weight: 600; margin-bottom: 3px; }
-.bk-feat p { font-size: .875rem; color: var(--text-2); }
-
-/* ---------- 15. PAKETLER ---------- */
+/* ---------- 14. PAKETLER ---------- */
 .pk-grid {
   display: grid;
   /* 5 paket: üstte 3, altta 2 — tek başına kalan kart olmasın */
@@ -959,7 +896,7 @@ h1, h2, h3, h4 {
   text-align: center;
 }
 
-/* ---------- 16. TEKLİF FORMU ---------- */
+/* ---------- 15. TEKLİF FORMU ---------- */
 .lead {
   display: grid;
   grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
@@ -1044,7 +981,7 @@ h1, h2, h3, h4 {
 .form-note.bad { background: rgba(195,45,35,.08); border: 1px solid rgba(195,45,35,.3); color: #a8271e; }
 .form-note a { font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
-/* ---------- 17. SSS ---------- */
+/* ---------- 16. SSS ---------- */
 .faq { max-width: 880px; border-top: 1px solid var(--line); }
 .faq-item { border-bottom: 1px solid var(--line); }
 .faq-q {
@@ -1092,7 +1029,7 @@ h1, h2, h3, h4 {
   font-size: .95rem;
 }
 
-/* ---------- 18. İLETİŞİM ---------- */
+/* ---------- 17. İLETİŞİM ---------- */
 .ct {
   display: grid;
   grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
@@ -1135,7 +1072,7 @@ h1, h2, h3, h4 {
 }
 .ct-map iframe { width: 100%; height: 420px; border: 0; filter: grayscale(.5) invert(.9) hue-rotate(180deg); }
 
-/* ---------- 19. FOOTER ---------- */
+/* ---------- 18. FOOTER ---------- */
 .ftr { background: var(--void); border-top: 1px solid var(--line); padding-top: clamp(56px, 6vw, 84px); }
 .ftr-grid {
   display: grid;
@@ -1190,7 +1127,7 @@ h1, h2, h3, h4 {
 .ftr-legal { display: flex; flex-wrap: wrap; gap: 20px; }
 .ftr-legal a:hover { color: var(--volt); }
 
-/* ---------- 20. CTA BANDI ---------- */
+/* ---------- 19. CTA BANDI ---------- */
 .cta-band { position: relative; background: var(--coal); overflow: hidden; }
 .cta-band::before {
   content: '';
@@ -1215,7 +1152,7 @@ h1, h2, h3, h4 {
 .cta-in p { color: var(--text-2); max-width: 54ch; }
 .cta-acts { display: flex; flex-wrap: wrap; gap: 13px; }
 
-/* ---------- 21. İÇ SAYFA HERO ---------- */
+/* ---------- 20. İÇ SAYFA HERO ---------- */
 .ph { position: relative; background: var(--void); overflow: hidden; border-bottom: 1px solid var(--line); }
 .ph::before {
   content: '';
@@ -1333,7 +1270,7 @@ h1, h2, h3, h4 {
   border-bottom: 1px solid var(--line);
 }
 
-/* ---------- 22. SABİT ÖĞELER ---------- */
+/* ---------- 21. SABİT ÖĞELER ---------- */
 .to-top {
   position: fixed;
   left: 22px;
@@ -1381,7 +1318,7 @@ h1, h2, h3, h4 {
 .mbar a svg { width: 16px; height: 16px; flex: none; }
 .mbar .wa { background: var(--volt); border-color: var(--volt); color: #0f2742; }
 
-/* ---------- 23. ÇEREZ BANDI ---------- */
+/* ---------- 22. ÇEREZ BANDI ---------- */
 .cookie {
   position: fixed;
   left: 0; right: 0; bottom: 0;
@@ -1413,7 +1350,7 @@ h1, h2, h3, h4 {
 .btn-secondary, .btn-outline { --bg: transparent; --fg: var(--text); --bd: var(--line-2); }
 .btn-secondary:hover, .btn-outline:hover { --bd: var(--text); }
 
-/* ---------- 24. DESTEK ASİSTANI (7/24) ---------- */
+/* ---------- 23. DESTEK ASİSTANI (7/24) ---------- */
 .support {
   position: fixed;
   right: 22px;
@@ -1580,14 +1517,14 @@ h1, h2, h3, h4 {
 }
 .support-wa:hover { color: var(--volt); }
 
-/* ---------- 25. DUYARLI TASARIM ---------- */
+/* ---------- 24. DUYARLI TASARIM ---------- */
 @media (max-width: 1080px) {
   :root { --pad: 32px; }
   .hero-in { grid-template-columns: 1fr; gap: 56px; }
   .viz { max-width: 540px; aspect-ratio: 1 / .92; }
   .svc-body { grid-template-columns: 1fr; padding-left: 76px; }
   .svc-fig { max-width: 440px; }
-  .mf, .bk-grid, .lead, .ct { grid-template-columns: 1fr; }
+  .mf, .lead, .ct { grid-template-columns: 1fr; }
   .mf-fig { order: -1; margin-top: 0; margin-bottom: 8px; }
   .steps { grid-template-columns: repeat(2, 1fr); }
   .step:nth-child(2) { border-right: 0; }
@@ -1673,7 +1610,7 @@ h1, h2, h3, h4 {
   .ct-map iframe { height: 280px; }
 }
 
-/* ---------- 26. AZALTILMIŞ HAREKET ---------- */
+/* ---------- 25. AZALTILMIŞ HAREKET ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
@@ -1688,7 +1625,7 @@ h1, h2, h3, h4 {
   .viz-panel { transform: none !important; }
 }
 
-/* ---------- 27. YAZDIRMA ---------- */
+/* ---------- 26. YAZDIRMA ---------- */
 @media print {
   .hdr, .support, .cookie, .to-top, .mbar, .ct-map, .hero::before, .hero::after { display: none !important; }
   body { background: #fff; color: #000; }
@@ -1707,7 +1644,7 @@ h1, h2, h3, h4 {
 /* akordiyon başlığı: h3 varsayılanlarını nötrle */
 .svc-item h3 { font-size: inherit; font-weight: inherit; letter-spacing: normal; line-height: inherit; }
 
-/* ---------- 28. HİZMET ARAYÜZ MAKETİ (pazaryeri · ERP) ---------- */
+/* ---------- 27. HİZMET ARAYÜZ MAKETİ (pazaryeri · ERP) ---------- */
 /* Yazılım hizmetlerinde stok fotoğraf yerine hero'daki panel dili */
 .svc-mock {
   background: var(--graphite);
