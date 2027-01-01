@@ -3,7 +3,7 @@
    Portföydeki gerçek projeler sırayla "kurulur":
    adres yazılır → iskelet çizilir → tasarım taranarak açılır → yayında.
    Proje listesi js/projects.js içindeki PROJELER dizisinden gelir;
-   görseli olan ilk 5 proje kullanılır.
+   görseli olan ve heroDisi işaretli olmayan ilk 5 proje kullanılır.
    ===================================================================== */
 (function () {
   'use strict';
@@ -18,7 +18,12 @@
   var countEl = document.getElementById('bldCount');
   var steps   = Array.prototype.slice.call(document.querySelectorAll('#bldSteps li'));
 
-  var list = (window.PROJELER || []).filter(function (p) { return p && p.gorsel; }).slice(0, 5);
+  // heroDisi işaretli kayıtlar (ör. pazaryeri mağaza yönetimi) bu sahneye
+  // girmez: 'iskelet -> tasarim -> yayinda' anlatisi yalnizca bizim
+  // kurdugumuz siteler icin dogru.
+  var list = (window.PROJELER || [])
+    .filter(function (p) { return p && p.gorsel && !p.heroDisi; })
+    .slice(0, 5);
   if (!list.length) return;
 
   // görselleri önceden yükle

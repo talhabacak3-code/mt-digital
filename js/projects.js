@@ -17,11 +17,25 @@
        baglanti:  'https://musteri-sitesi.com'         // yoksa satırı silin
      }
 
+   Web sitesi olmayan işler (pazaryeri mağaza yönetimi gibi) için kayda
+   heroDisi: true ekleyin: kart portföyde görünür, ancak hero'daki 'siteyi
+   kurma' animasyonuna girmez — o anlatı yalnızca bizim kurduğumuz siteler
+   için doğru.
+
    Görselleri assets/img/portfoy/ klasörüne koyun.
    Yalnızca gerçekten tamamlanmış ve paylaşım izni olan projeleri ekleyin.
    ===================================================================== */
 
 window.PROJELER = [
+  {
+    baslik:    'Şegra Pure Life',
+    kategori:  'Pazaryeri · Trendyol & Hepsiburada',
+    aciklama:  'Takviye edici gıda satan marka için pazaryeri danışmanlığı: Trendyol ve Hepsiburada mağazalarının yönetimi, ürün listeleme ve optimizasyon, reklam ve kampanya takibi.',
+    gorsel:    'assets/img/portfoy/segra-pure-life.jpg',
+    gorselAlt: 'Şegra Pure Life Trendyol mağazasının görünümü',
+    baglanti:  'https://www.trendyol.com/magaza/segra-pure-life-m-1202265',
+    heroDisi:  true
+  },
   {
     baslik:    'Ahmet Barlak İnşaat & Mühendislik',
     kategori:  'İnşaat · Kurumsal Web Tasarım',
